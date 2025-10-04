@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+.counter-container {
+  counter-reset: step;
+}
+
+.counter-container span::before {
+  counter-increment: step;
+  content: counter(step) ": ";
+  margin-right: 5px;
+  font-family: monospace;
+}
