@@ -1,12 +1,21 @@
 @import "tailwindcss";
 
 .counter-container {
-  counter-reset: step;
+  counter-reset: count-val;
 }
 
 .counter-container span::before {
-  counter-increment: step;
-  content: counter(step) ": ";
+  counter-increment: count-val 2;
+  content: counter(count-val);
   margin-right: 5px;
   font-family: monospace;
+}
+
+body {
+  counter-reset: tile-num;
+}
+
+h1.title::before {
+  counter-increment: tile-num;
+  content: counter(tile-num) ": ";
 }
