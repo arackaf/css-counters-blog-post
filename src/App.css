@@ -5,7 +5,7 @@
 }
 
 .counter-container span::before {
-  counter-increment: count-val 2;
+  counter-increment: count-val;
   content: counter(count-val);
   margin-right: 5px;
   font-family: monospace;
