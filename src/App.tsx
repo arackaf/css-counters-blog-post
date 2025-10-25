@@ -16,6 +16,30 @@ function App() {
         <h1 className="title">This is a title</h1>
         <p>Content content content</p>
       </div>
+      <hr />
+      <br />
+
+      <div className="nested">
+        <h1 className="title">This is a title</h1>
+        <p>Content content content</p>
+        <h1 className="title">This is the next title</h1>
+        <p>
+          Content content content
+          <div className="nested">
+            <h1 className="title">Nested title</h1>
+            <p>Content content content</p>
+            <h1 className="title">Nested title</h1>
+            <p>
+              Content content content
+              <div className="nested">
+                <h1 className="title">Nested 2nd title</h1>
+              </div>
+            </p>
+          </div>
+        </p>
+        <h1 className="title">Last title</h1>
+        <p>Content content content</p>
+      </div>
     </div>
   );
 }

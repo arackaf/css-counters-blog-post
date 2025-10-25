@@ -6,7 +6,7 @@
 
 .counter-container span::before {
   counter-increment: count-val;
-  content: counter(count-val);
+  content: counter(count-val, upper-roman);
   margin-right: 5px;
   font-family: monospace;
 }
@@ -18,4 +18,17 @@ body {
 h1.title::before {
   counter-increment: tile-num;
   content: counter(tile-num) ": ";
+}
+
+.nested {
+  counter-reset: nested-num;
+}
+.nested p {
+  margin-left: 10px;
+}
+
+.nested h1.title::before {
+  counter-increment: nested-num;
+  content: counters(nested-num, ".");
+  margin-right: 5px;
 }
